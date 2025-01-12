@@ -33,6 +33,3 @@ password: YOUR_PTERODACTYL_USER-API-KEY
 3. Navigate To `API Credentials` Tab
 4. Click The Create Button & Copy The API Key
 ![image](https://i.imgur.com/KlgVpEH.png)
-
-## Authors
-- [@nekomonci12](https://www.github.com/nekomonci12)
