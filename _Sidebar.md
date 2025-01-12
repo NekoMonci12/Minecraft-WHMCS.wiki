@@ -1,2 +1,1 @@
-***
-![image](https://i.imgur.com/kyoonci.png)
+[![image](https://i.imgur.com/kyoonci.png)](https://yuemi.org)
